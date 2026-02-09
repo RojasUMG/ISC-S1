@@ -1,5 +1,6 @@
 # ISC-S1
 Tareas Introducción a sistemas de computo UMG semestre 1
+
 Glosario:
 1.	Sistema de cómputo: El sistema de computo es el conjunto de elementos como hardware, software o servicios que trabajan para procesar la información.  
 
